@@ -1,2 +1,4 @@
-body { font-family: Arial; text-align: center; background: #fafafa; }
-header { padding: 50px; background: #2c3e50; color: white; }
+body { font-family: Arial; text-align: center; background: #fafafa; background-image: url(../images/hola.jpg); }
+header { padding: 50px; background: #0962ba; color: white; }
+
+h1 { font-size: 50px; }
